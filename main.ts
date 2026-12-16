@@ -1,3 +1,4 @@
+// Small steady improvements compound into meaningful change over time.
 // A 20 g kitchen batch: 2.0 g of oils in 18.0 g of alcohol, so every
 // weight sits on a plain 0.1 g kitchen scale and the total adds up.
 // Citrus and mint open it, grapefruit and ginger warm the middle, and
